@@ -55,5 +55,6 @@ Materials Scientist turned Data Scientist with 13+ years of R&D experience at Ta
 
 ### 🏅 Certifications
 
+- AWS Certified Machine Learning Engineer – Associate (2026)
 - AWS Certified AI Practitioner (2026)
 - Machine Learning Specialization — DeepLearning.AI / Andrew Ng (2023)
