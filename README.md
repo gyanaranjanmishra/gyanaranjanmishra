@@ -25,13 +25,25 @@ Materials Scientist turned Data Scientist with 13+ years of R&D experience at Ta
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
 
 ---
+
+### 📌 Featured Projects
+
+| Project | What it is |
+|---|---|
+| **[Materials-Science QA Chatbot](https://github.com/gyanaranjanmishra/mat-sci-qa-chatbot)** | Local RAG over 50 electrical-steel research papers. LangGraph pipeline with hybrid BM25 + embedding retrieval and schema-validated, cited answers from a 9B model (Ollama) on an 8 GB GPU. 90% correct on source-worded questions and 67% on reworded ones, with every experiment documented, including the ones that failed. |
+| **[GOT-QA](https://github.com/gyanaranjanmishra/GOT-QA)** | RAG Q&A over the A Song of Ice and Fire books: FAISS, cross-encoder reranking, Claude Haiku. |
+| **[job-tracker](https://github.com/gyanaranjanmishra/job-tracker)** | Local-first job search dashboard with AI resume matching (Next.js + Claude API). |
+| **[ReefBerry](https://github.com/gyanaranjanmishra/ReefBerry)** | Reef aquarium controller for Raspberry Pi: smart-plug control, feeding and water-change modes, alerts. |
 
 ### 🚀 What I'm Working On
 
 - Building ML pipelines for finance, healthcare, and consumer goods
 - GenAI applications using RAG, FAISS, and Claude API
+- Local LLM systems: RAG agents that run fully on a laptop GPU, with honest evaluation
 - Expanding portfolio projects across NLP and time-series forecasting
 
 ### 🤝 Open To
